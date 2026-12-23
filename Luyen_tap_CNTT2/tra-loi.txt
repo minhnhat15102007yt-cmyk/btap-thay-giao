@@ -1,0 +1,23 @@
+Họ tên : Nguyễn Đăng Minh Nhật
+Mã sinh viên : B26DTCN100
+Lớp
+Mã đề A
+
+Câu 1 . 
+trang có chữ nhưng mất màu vì link sai cái href phải là href="css/style.css"
+nếu chỉ sửa màu trong elements rồi tải lại , thì màu sẽ không còn 
+muốn lưu lâu dài , em vào css em ấn tổ hợp ctrl + s 
+
+Câu 2
+<form action="/tim" method="get">
+  <label for="q">Từ+khóa</label>
+  <input id="q" name="q" value="anh+pho">
+  <input type="radio" name="buoi" value="sang" checked>
+  <input type="checkbox" name="tang" value="1">
+  <button>Tìm</button>
+</form>
+ô đánh dấu không có trong dữ liệu vì Với method="get" , các ô <input type="checkbox"> chỉ được gửi kèm cặp name=value khi đang ở trạng thái được tích. Ở đây <input type="checkbox" name="tang" value="1"> không có checked nên trình duyệt bỏ qua nó khi tạo chuỗi truy vấn.   
+
+Câu 3
+chữ A có màu teal còn chữ B có màu purple vì chữ A nằm trong class="note" và tệp này trng css đang được cho màu teal và B cx tương tự như vậy . 
+1 quy tắc : p.note { color : navy ; }
